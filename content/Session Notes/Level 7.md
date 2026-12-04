@@ -1,3 +1,5 @@
+## 12.3.26 - Bulette!
+The group continues to the next room, finding hobgoblins and a Bulette rider (Nartham). A fight breaks out, the hobgoblins are killed, but Nartham and his bulette mount escaped while the party ran away! **Everyone moved to level 8!**
 ## 11.19.26 - Cave diving
 The party descends deeper under the earth, finding a pathway that leads over a chasm. They are beset by gargoyles, which push Tiny and Cat-delia off the pathway. The tables quickly turn, as Yelena strikes the final blow by diving off the pathway and striking down the last enemy!
 ## 11.12.26 - Sneaking into a monestary
