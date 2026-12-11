@@ -1,0 +1,2 @@
+## 12.10.2026 - Misogynistic guards
+The party decides against rushing back into the room where the bulette was, and explores a side cavern. They find two cavern entrances, and sneak next to a room with a meditating figure and two guards. Tiny punches Conrad (as he says that Meanie is already dead) alerting the guards to their presence. The fight is on, as Conrad is knocked unconcious by a spellcaster hitting the group with two spells!
